@@ -1,0 +1,22 @@
+<svg width="740" height="620" viewBox="0 0 740 620" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="740" height="620" rx="24" fill="#FFF8EF"/>
+  <rect x="52" y="58" width="180" height="88" rx="16" fill="#1C2431"/>
+  <text x="82" y="108" fill="#FFF8EF" font-family="Arial, sans-serif" font-size="24">AI workflows</text>
+  <rect x="286" y="58" width="180" height="88" rx="16" fill="#D7ECE8"/>
+  <text x="314" y="108" fill="#1F6C72" font-family="Arial, sans-serif" font-size="24">Custom APIs</text>
+  <rect x="520" y="58" width="168" height="88" rx="16" fill="#F2D3C9"/>
+  <text x="546" y="108" fill="#A74E35" font-family="Arial, sans-serif" font-size="24">Cloud fixes</text>
+  <rect x="168" y="238" width="184" height="96" rx="18" fill="#FFFDF7" stroke="#D8CCBC"/>
+  <text x="206" y="294" fill="#1C2431" font-family="Arial, sans-serif" font-size="24">Engineering</text>
+  <rect x="394" y="238" width="184" height="96" rx="18" fill="#FFFDF7" stroke="#D8CCBC"/>
+  <text x="436" y="294" fill="#1C2431" font-family="Arial, sans-serif" font-size="24">Research</text>
+  <rect x="248" y="436" width="244" height="110" rx="22" fill="#1F6C72"/>
+  <text x="296" y="498" fill="#FFF8EF" font-family="Arial, sans-serif" font-size="28">Client trust</text>
+  <path d="M142 146L252 238" stroke="#C9982F" stroke-width="5" stroke-linecap="round" stroke-dasharray="10 12"/>
+  <path d="M376 146L350 238" stroke="#1F6C72" stroke-width="5" stroke-linecap="round" stroke-dasharray="10 12"/>
+  <path d="M590 146L486 238" stroke="#D86B4D" stroke-width="5" stroke-linecap="round" stroke-dasharray="10 12"/>
+  <path d="M262 334L336 436" stroke="#1F6C72" stroke-width="5" stroke-linecap="round" stroke-dasharray="10 12"/>
+  <path d="M486 334L404 436" stroke="#C9982F" stroke-width="5" stroke-linecap="round" stroke-dasharray="10 12"/>
+  <circle cx="370" cy="334" r="24" fill="#F7F0E5" stroke="#D8CCBC" stroke-width="4"/>
+  <circle cx="370" cy="334" r="8" fill="#1C2431"/>
+</svg>
