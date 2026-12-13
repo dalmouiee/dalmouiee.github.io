@@ -1,6 +1,5 @@
 (function () {
-  var root = document.documentElement;
-  root.classList.remove("no-js");
+  document.documentElement.classList.add("js");
 
   // Mobile navigation
   var toggle = document.querySelector(".nav-toggle");
@@ -55,6 +54,15 @@
       el.classList.add("is-visible");
     });
   }
+
+  // Cursor glow on service tiles
+  document.querySelectorAll(".tile").forEach(function (tile) {
+    tile.addEventListener("pointermove", function (event) {
+      var rect = tile.getBoundingClientRect();
+      tile.style.setProperty("--mx", event.clientX - rect.left + "px");
+      tile.style.setProperty("--my", event.clientY - rect.top + "px");
+    });
+  });
 
   // Footer year
   document.querySelectorAll("[data-year]").forEach(function (el) {
