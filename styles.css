@@ -2106,3 +2106,301 @@ p {
     animation: none;
   }
 }
+
+/* ==========================================================================
+   Home page delivery pipeline
+   ========================================================================== */
+
+.pipeline {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: clamp(1rem, 2.2vw, 1.75rem);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.stage {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+  padding: 1.15rem 1.1rem 1rem;
+  border: 1px solid var(--line-strong);
+  border-radius: 16px;
+  background: var(--surface);
+  text-align: left;
+}
+
+/* connector to the next stage */
+.stage:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  top: 38px;
+  left: 100%;
+  width: clamp(1rem, 2.2vw, 1.75rem);
+  height: 2px;
+  background: linear-gradient(90deg, var(--cyan), #a78bfa);
+  opacity: 0.7;
+  transform-origin: left center;
+}
+
+.stage-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.stage-icon {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  border: 1px solid var(--line-strong);
+  background: var(--bg-2);
+  font-family: var(--mono);
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.stage-num {
+  font-family: var(--mono);
+  font-size: 0.75rem;
+  color: var(--muted);
+}
+
+.stage h3 {
+  font-size: 1.05rem;
+  line-height: 1.25;
+}
+
+.stage ul {
+  display: grid;
+  gap: 0.35rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  line-height: 1.45;
+  color: var(--text-2);
+}
+
+.stage ul li::before {
+  content: "\203A";
+  margin-right: 0.4rem;
+  color: var(--muted);
+}
+
+.stage-status {
+  align-self: flex-start;
+  margin-top: auto;
+  padding: 0.15rem 0.55rem;
+  border-radius: 999px;
+  font-family: var(--mono);
+  font-size: 0.68rem;
+  color: var(--muted);
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.st-req .stage-icon { color: #fbbf24; }
+.st-tools .stage-icon { color: #60a5fa; }
+.st-sec .stage-icon { color: var(--lime); }
+.st-dep .stage-icon { color: #f472b6; }
+
+.st-ai {
+  border-color: rgba(34, 211, 238, 0.5);
+  background:
+    linear-gradient(180deg, rgba(34, 211, 238, 0.09), rgba(139, 92, 246, 0.07)),
+    var(--surface);
+  box-shadow: 0 0 50px -12px rgba(34, 211, 238, 0.45);
+}
+
+.st-ai .stage-icon {
+  border: 0;
+  background: var(--grad);
+  color: #05060a;
+}
+
+.pipeline-loop {
+  position: relative;
+  margin-top: 1.4rem;
+  padding: 0.7rem 1rem;
+  border: 1px dashed rgba(255, 255, 255, 0.16);
+  border-radius: 12px;
+  text-align: center;
+  font-family: var(--mono);
+  font-size: 0.76rem;
+  color: var(--text-2);
+}
+
+/* A highlight travels through the stages, one after another, forever */
+.stage {
+  animation: stage-active 10s ease-in-out infinite;
+  animation-delay: calc(var(--step, 0) * 2s + 2.5s);
+}
+
+.stage .stage-status {
+  animation: status-active 10s ease-in-out infinite;
+  animation-delay: calc(var(--step, 0) * 2s + 2.5s);
+}
+
+@keyframes stage-active {
+  0%,
+  22%,
+  100% {
+    border-color: var(--line-strong);
+    transform: none;
+  }
+  6%,
+  16% {
+    border-color: rgba(34, 211, 238, 0.85);
+    transform: translateY(-4px);
+  }
+}
+
+@keyframes status-active {
+  0%,
+  22%,
+  100% {
+    color: var(--muted);
+    background: rgba(255, 255, 255, 0.05);
+  }
+  6%,
+  16% {
+    color: #05060a;
+    background: var(--cyan);
+  }
+}
+
+/* One-time build on page load: stages appear left to right */
+.js .pipeline-wrap .stage {
+  opacity: 0;
+}
+
+.js .pipeline-wrap .stage:not(:last-child)::after {
+  transform: scaleX(0);
+}
+
+.js .pipeline-wrap.is-visible .stage {
+  animation:
+    mf-pop 0.6s cubic-bezier(0.2, 0.8, 0.2, 1.2) forwards,
+    stage-active 10s ease-in-out infinite;
+  animation-delay:
+    calc(0.4s + var(--step, 0) * 0.28s),
+    calc(var(--step, 0) * 2s + 2.5s);
+}
+
+.js .pipeline-wrap.is-visible .stage:not(:last-child)::after {
+  animation: mf-draw 0.35s ease-out forwards;
+  animation-delay: calc(0.7s + var(--step, 0) * 0.28s);
+}
+
+.js .pipeline-wrap .pipeline-loop {
+  opacity: 0;
+  transition: opacity 0.6s ease 2s;
+}
+
+.js .pipeline-wrap.is-visible .pipeline-loop {
+  opacity: 1;
+}
+
+@media (max-width: 1024px) {
+  .pipeline {
+    grid-template-columns: 1fr;
+    gap: 1.1rem;
+  }
+
+  .stage {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    grid-template-areas:
+      "icon title status"
+      "icon list list";
+    column-gap: 1rem;
+    row-gap: 0.35rem;
+    align-items: center;
+  }
+
+  .stage-top {
+    grid-area: icon;
+    align-self: start;
+  }
+
+  .stage-num {
+    display: none;
+  }
+
+  .stage h3 {
+    grid-area: title;
+  }
+
+  .stage ul {
+    grid-area: list;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem 1rem;
+  }
+
+  .stage-status {
+    grid-area: status;
+    margin-top: 0;
+    align-self: center;
+  }
+
+  .stage:not(:last-child)::after {
+    top: 100%;
+    left: 38px;
+    width: 2px;
+    height: 1.1rem;
+    background: linear-gradient(180deg, var(--cyan), #a78bfa);
+    transform-origin: top center;
+  }
+
+  .js .pipeline-wrap .stage:not(:last-child)::after {
+    transform: scaleY(0);
+  }
+
+  .js .pipeline-wrap.is-visible .stage:not(:last-child)::after {
+    animation-name: mf-draw-y;
+  }
+
+  @keyframes stage-active {
+    0%,
+    22%,
+    100% {
+      border-color: var(--line-strong);
+    }
+    6%,
+    16% {
+      border-color: rgba(34, 211, 238, 0.85);
+    }
+  }
+}
+
+@keyframes mf-draw-y {
+  to {
+    transform: scaleY(1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .stage,
+  .stage .stage-status,
+  .js .pipeline-wrap .stage,
+  .js .pipeline-wrap.is-visible .stage {
+    opacity: 1;
+    animation: none;
+  }
+
+  .js .pipeline-wrap .stage:not(:last-child)::after {
+    transform: none;
+    animation: none;
+  }
+
+  .js .pipeline-wrap .pipeline-loop {
+    opacity: 1;
+  }
+}

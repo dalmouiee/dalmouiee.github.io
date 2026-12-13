@@ -23,7 +23,7 @@
       href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800&family=Geist+Mono:wght@400;500&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="./styles.css?v=5" />
+    <link rel="stylesheet" href="./styles.css?v=6" />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -90,59 +90,46 @@
             <span><strong>Macarthur</strong> based, remote Australia-wide</span>
           </div>
 
-          <div class="workflow reveal" role="img" aria-label="Example automation: enquiries from Gmail, your website and your calendar go to an AI assistant, which drafts a reply for you to approve, updates your CRM and prepares a quote in Xero.">
+          <div class="workflow pipeline-wrap reveal" role="img" aria-label="How I deliver: 1 requirements, 2 connect the tools you already use, 3 integrate AI, 4 security and maintenance, 5 deployment, then continuous improvement.">
             <div class="workflow-bar" aria-hidden="true">
               <span class="dots"><i></i><i></i><i></i></span>
-              <span>enquiry-assistant.workflow</span>
-              <span class="workflow-live">&#9679; running</span>
+              <span>how-i-deliver.pipeline</span>
+              <span class="workflow-live">&#9679; end to end</span>
             </div>
             <div class="workflow-body" aria-hidden="true">
-              <svg class="workflow-svg" viewBox="0 0 100 100" preserveAspectRatio="none">
-                <defs>
-                  <linearGradient id="wfGrad" x1="0" x2="1" y1="0" y2="0">
-                    <stop offset="0" stop-color="#22d3ee" />
-                    <stop offset="1" stop-color="#a78bfa" />
-                  </linearGradient>
-                </defs>
-                <g>
-                  <path class="wf-path" vector-effect="non-scaling-stroke" d="M30 22 C34 22 34 50 38 50" />
-                  <path class="wf-path" vector-effect="non-scaling-stroke" d="M30 50 L38 50" />
-                  <path class="wf-path" vector-effect="non-scaling-stroke" d="M30 78 C34 78 34 50 38 50" />
-                  <path class="wf-path" vector-effect="non-scaling-stroke" d="M62 50 C66 50 66 22 70 22" />
-                  <path class="wf-path" vector-effect="non-scaling-stroke" d="M62 50 L70 50" />
-                  <path class="wf-path" vector-effect="non-scaling-stroke" d="M62 50 C66 50 66 78 70 78" />
-                  <path class="wf-flow" vector-effect="non-scaling-stroke" d="M30 22 C34 22 34 50 38 50" />
-                  <path class="wf-flow" vector-effect="non-scaling-stroke" d="M30 50 L38 50" />
-                  <path class="wf-flow" vector-effect="non-scaling-stroke" d="M30 78 C34 78 34 50 38 50" />
-                  <path class="wf-flow" vector-effect="non-scaling-stroke" d="M62 50 C66 50 66 22 70 22" />
-                  <path class="wf-flow" vector-effect="non-scaling-stroke" d="M62 50 L70 50" />
-                  <path class="wf-flow" vector-effect="non-scaling-stroke" d="M62 50 C66 50 66 78 70 78" />
-                </g>
-              </svg>
-              <div class="wf-grid">
-                <div class="wf-col">
-                  <div class="node"><span class="node-icon ni-red">M</span><div><strong>New email enquiry</strong><small>Gmail &middot; 08:14</small></div></div>
-                  <div class="node"><span class="node-icon ni-blue">&lt;/&gt;</span><div><strong>Website quote form</strong><small>Webhook &middot; 08:31</small></div></div>
-                  <div class="node"><span class="node-icon ni-amber">&#9719;</span><div><strong>Missed call note</strong><small>Calendar &middot; 09:02</small></div></div>
-                </div>
-                <div class="node node-agent">
-                  <div class="agent-head">
-                    <span class="node-icon">AI</span>
-                    <div><strong>Enquiry assistant</strong><small>Claude &middot; read-only access</small></div>
-                  </div>
-                  <ul class="agent-steps">
-                    <li>Classified as new job lead</li>
-                    <li>Pulled pricing from Notion</li>
-                    <li>Matched existing contact</li>
-                    <li class="pending">Drafting reply in your tone</li>
-                  </ul>
-                </div>
-                <div class="wf-col wf-col-out">
-                  <div class="node node-approve"><span class="node-icon ni-green">&#10003;</span><div><strong>Reply ready for you</strong><small>You approve &middot; then send</small></div></div>
-                  <div class="node"><span class="node-icon ni-blue">CRM</span><div><strong>Lead added</strong><small>HubSpot &middot; Pipedrive</small></div></div>
-                  <div class="node"><span class="node-icon ni-green">$</span><div><strong>Draft quote</strong><small>Xero &middot; awaiting review</small></div></div>
-                </div>
-              </div>
+              <ol class="pipeline">
+                <li class="stage st-req">
+                  <div class="stage-top"><span class="stage-icon">?</span><span class="stage-num">01</span></div>
+                  <h3>Requirements</h3>
+                  <ul><li>Discovery workshop</li><li>Map your processes</li><li>Agree success measures</li></ul>
+                  <span class="stage-status">scope</span>
+                </li>
+                <li class="stage st-tools">
+                  <div class="stage-top"><span class="stage-icon">&#9881;</span><span class="stage-num">02</span></div>
+                  <h3>Your tools</h3>
+                  <ul><li>Gmail &amp; Google Drive</li><li>Xero &middot; Odoo</li><li>Notion &middot; CRM</li></ul>
+                  <span class="stage-status">connect</span>
+                </li>
+                <li class="stage st-ai">
+                  <div class="stage-top"><span class="stage-icon">AI</span><span class="stage-num">03</span></div>
+                  <h3>AI integration</h3>
+                  <ul><li>Claude agents</li><li>MCP connectors</li><li>Human approval steps</li></ul>
+                  <span class="stage-status">build</span>
+                </li>
+                <li class="stage st-sec">
+                  <div class="stage-top"><span class="stage-icon">&#9919;</span><span class="stage-num">04</span></div>
+                  <h3>Security &amp; maintenance</h3>
+                  <ul><li>Least-privilege access</li><li>Audit logs &amp; change log</li><li>Monitoring &amp; updates</li></ul>
+                  <span class="stage-status">protect</span>
+                </li>
+                <li class="stage st-dep">
+                  <div class="stage-top"><span class="stage-icon">&#8599;</span><span class="stage-num">05</span></div>
+                  <h3>Deployment</h3>
+                  <ul><li>Cloud or on-premise</li><li>Training &amp; docs</li><li>Ongoing support</li></ul>
+                  <span class="stage-status">launch</span>
+                </li>
+              </ol>
+              <div class="pipeline-loop"><span>&#8635; Continuous improvement: measure, refine and extend what works</span></div>
             </div>
           </div>
         </div>
@@ -368,6 +355,6 @@
       </div>
     </footer>
 
-    <script src="./site.js?v=5" defer></script>
+    <script src="./site.js?v=6" defer></script>
   </body>
 </html>
