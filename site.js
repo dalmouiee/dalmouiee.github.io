@@ -33,7 +33,7 @@
   }
 
   // Number each step of the mini flow diagrams so CSS can play them in sequence
-  document.querySelectorAll(".mini-flow").forEach(function (flow) {
+  document.querySelectorAll(".mini-flow, .pipeline").forEach(function (flow) {
     var steps = flow.children;
     for (var i = 0; i < steps.length; i++) {
       steps[i].style.setProperty("--step", i);

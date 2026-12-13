@@ -23,7 +23,7 @@
       href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800&family=Geist+Mono:wght@400;500&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="./styles.css?v=5" />
+    <link rel="stylesheet" href="./styles.css?v=6" />
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
@@ -62,6 +62,74 @@
       </section>
 
       <section class="section section-tight">
+        <div class="container">
+          <div class="section-head">
+            <p class="eyebrow">Featured project</p>
+            <h2>AI enquiry assistant</h2>
+            <p class="lead">New enquiries from email, the website and missed calls go to one AI assistant. It sorts each one, checks pricing and contact history, and prepares a reply, a CRM entry and a draft quote for the owner to approve.</p>
+          </div>
+          <div class="workflow reveal" role="img" aria-label="AI enquiry assistant: enquiries from Gmail, your website and your calendar go to an AI assistant, which drafts a reply for you to approve, updates your CRM and prepares a quote in Xero.">
+            <div class="workflow-bar" aria-hidden="true">
+              <span class="dots"><i></i><i></i><i></i></span>
+              <span>enquiry-assistant.workflow</span>
+              <span class="workflow-live">&#9679; running</span>
+            </div>
+            <div class="workflow-body" aria-hidden="true">
+              <svg class="workflow-svg" viewBox="0 0 100 100" preserveAspectRatio="none">
+                <defs>
+                  <linearGradient id="wfGrad" x1="0" x2="1" y1="0" y2="0">
+                    <stop offset="0" stop-color="#22d3ee" />
+                    <stop offset="1" stop-color="#a78bfa" />
+                  </linearGradient>
+                </defs>
+                <g>
+                  <path class="wf-path" vector-effect="non-scaling-stroke" d="M30 22 C34 22 34 50 38 50" />
+                  <path class="wf-path" vector-effect="non-scaling-stroke" d="M30 50 L38 50" />
+                  <path class="wf-path" vector-effect="non-scaling-stroke" d="M30 78 C34 78 34 50 38 50" />
+                  <path class="wf-path" vector-effect="non-scaling-stroke" d="M62 50 C66 50 66 22 70 22" />
+                  <path class="wf-path" vector-effect="non-scaling-stroke" d="M62 50 L70 50" />
+                  <path class="wf-path" vector-effect="non-scaling-stroke" d="M62 50 C66 50 66 78 70 78" />
+                  <path class="wf-flow" vector-effect="non-scaling-stroke" d="M30 22 C34 22 34 50 38 50" />
+                  <path class="wf-flow" vector-effect="non-scaling-stroke" d="M30 50 L38 50" />
+                  <path class="wf-flow" vector-effect="non-scaling-stroke" d="M30 78 C34 78 34 50 38 50" />
+                  <path class="wf-flow" vector-effect="non-scaling-stroke" d="M62 50 C66 50 66 22 70 22" />
+                  <path class="wf-flow" vector-effect="non-scaling-stroke" d="M62 50 L70 50" />
+                  <path class="wf-flow" vector-effect="non-scaling-stroke" d="M62 50 C66 50 66 78 70 78" />
+                </g>
+              </svg>
+              <div class="wf-grid">
+                <div class="wf-col">
+                  <div class="node"><span class="node-icon ni-red">M</span><div><strong>New email enquiry</strong><small>Gmail &middot; 08:14</small></div></div>
+                  <div class="node"><span class="node-icon ni-blue">&lt;/&gt;</span><div><strong>Website quote form</strong><small>Webhook &middot; 08:31</small></div></div>
+                  <div class="node"><span class="node-icon ni-amber">&#9719;</span><div><strong>Missed call note</strong><small>Calendar &middot; 09:02</small></div></div>
+                </div>
+                <div class="node node-agent">
+                  <div class="agent-head">
+                    <span class="node-icon">AI</span>
+                    <div><strong>Enquiry assistant</strong><small>AI agent &middot; read-only access</small></div>
+                  </div>
+                  <ul class="agent-steps">
+                    <li>Classified as new job lead</li>
+                    <li>Pulled pricing from Notion</li>
+                    <li>Matched existing contact</li>
+                    <li class="pending">Drafting reply in your tone</li>
+                  </ul>
+                </div>
+                <div class="wf-col wf-col-out">
+                  <div class="node node-approve"><span class="node-icon ni-green">&#10003;</span><div><strong>Reply ready for you</strong><small>You approve &middot; then send</small></div></div>
+                  <div class="node"><span class="node-icon ni-blue">CRM</span><div><strong>Lead added</strong><small>HubSpot &middot; Pipedrive</small></div></div>
+                  <div class="node"><span class="node-icon ni-green">$</span><div><strong>Draft quote</strong><small>Xero &middot; awaiting review</small></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="tag-row" style="margin-top: 1.25rem">
+            <span class="tag">Gmail</span><span class="tag">AI agent</span><span class="tag">HubSpot / Pipedrive</span><span class="tag">Xero</span><span class="tag">Human approval</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" style="padding-top: 0">
         <div class="container">
           <div class="section-head">
             <p class="eyebrow">Client work</p>
@@ -201,6 +269,6 @@
       </div>
     </footer>
 
-    <script src="./site.js?v=5" defer></script>
+    <script src="./site.js?v=6" defer></script>
   </body>
 </html>
