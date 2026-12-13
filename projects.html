@@ -1,236 +1,218 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-AU" class="no-js">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Projects | Daniel Al Mouiee</title>
-    <meta
-      name="description"
-      content="Selected project areas and current work by Daniel Al Mouiee across automation, infrastructure, software, and research-adjacent systems."
-    />
+    <title>Work | Daniel Al Mouiee, AI &amp; Business Automation</title>
+    <meta name="description" content="Selected freelance automation and AI projects, plus engineering and research work in healthcare data systems." />
+    <link rel="canonical" href="https://dalmouiee.github.io/projects.html" />
+    <meta name="theme-color" content="#f7f5f0" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="en_AU" />
+    <meta property="og:site_name" content="Daniel Al Mouiee" />
+    <meta property="og:title" content="Work | Daniel Al Mouiee, AI &amp; Business Automation" />
+    <meta property="og:description" content="Selected freelance automation and AI projects, plus engineering and research work in healthcare data systems." />
+    <meta property="og:url" content="https://dalmouiee.github.io/projects.html" />
+    <meta property="og:image" content="https://dalmouiee.github.io/assets/og-image.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;700;800&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="./styles.css" />
   </head>
   <body>
-    <div class="site-wrap">
-      <header class="site-header">
-        <a class="brand" href="./index.html">Daniel Al Mouiee</a>
-        <nav class="site-nav" aria-label="Primary">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="./index.html" aria-label="Daniel Al Mouiee, home">
+          <span class="brand-mark" aria-hidden="true">DA</span>
+          <span class="brand-text">
+            <span>Daniel Al Mouiee</span>
+            <small>AI &amp; Business Automation</small>
+          </span>
+        </a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+          <span></span>
+        </button>
+        <nav class="site-nav" id="site-nav" aria-label="Primary">
           <a href="./services.html">Services</a>
-          <a href="./projects.html" aria-current="page">Projects</a>
-          <a href="./achievements.html">Achievements</a>
-          <a href="./index.html#contact">Contact</a>
+          <a href="./index.html#process">How I work</a>
+          <a href="./projects.html" aria-current="page">Work</a>
+          <a href="./about.html">About</a>
+          <a class="nav-cta" href="./index.html#contact">Book a free chat</a>
         </nav>
-      </header>
+      </div>
+    </header>
 
-      <main>
-        <section class="page-hero">
-          <p class="kicker">Projects</p>
-          <h1>Commercial, research, and open-source work.</h1>
-          <p class="hero-copy narrow-copy">
-            A clearer view of the systems, platforms, and public technical work behind my experience.
+    <main id="main">
+      <section class="page-hero">
+        <div class="container">
+          <p class="eyebrow">Work</p>
+          <h1>Selected work, <em>from small business to research.</em></h1>
+          <p class="lead">
+            A mix of freelance jobs for local businesses and individuals, and the larger engineering
+            and research work behind them. Client details are shared only with permission.
           </p>
-        </section>
+        </div>
+      </section>
 
-        <section class="section">
+      <section class="section" style="padding-top: 0">
+        <div class="container">
           <div class="section-head">
-            <p class="kicker">Commercial</p>
-            <h2>Commercial projects</h2>
+            <p class="eyebrow">Client work</p>
+            <h2>Recent freelance projects</h2>
           </div>
-
-          <div class="stack-grid">
-            <article class="detail-card">
-              <h2>SeeTreat Medical backend platform</h2>
-              <p>
-                Led backend development for a Django-based application used by Cancer Therapy Centres,
-                integrating oncology information systems and medical imaging databases to support heavy
-                computation and clinical-facing workflows.
-              </p>
-              <ul>
-                <li>Django backend development for a production medical software platform</li>
-                <li>Integration with oncology information systems and imaging databases</li>
-                <li>Support for full-stack work, CI/CD, and software installation with clinic IT teams</li>
-              </ul>
-              <div class="card-links">
-                <span class="muted-chip">Commercial project</span>
-                <a class="inline-link" href="https://www.seetreatmedical.com/art1" target="_blank" rel="noreferrer">
-                  SeeTreat ART
-                </a>
-              </div>
+          <div class="grid grid-2">
+            <article class="card reveal">
+              <h3>OpenClaw AI agent set-up</h3>
+              <p>Installed and configured an OpenClaw AI agent on a Mac mini M4, ready for the client to use day to day.</p>
+              <div class="tag-row"><span class="tag">AI agents</span><span class="tag">Set-up</span><span class="tag">Training</span></div>
             </article>
-
-            <article class="detail-card">
-              <h2>Clinic to Cloud automation and QA systems</h2>
-              <p>
-                Built automated testing frameworks, API testing flows, CI/CD integrations, and Selenium-based
-                testing for practice management software during earlier commercial automation work.
-              </p>
-              <ul>
-                <li>Automated API testing with Postman and Azure DevOps</li>
-                <li>Visual and functional testing with Selenium</li>
-                <li>Process automation that improved onboarding efficiency</li>
-              </ul>
-              <div class="card-links">
-                <span class="muted-chip">Commercial project</span>
-              </div>
+            <article class="card reveal">
+              <h3>Research workflow automation</h3>
+              <p>Connected Zotero to Notion and built a structured literature review workspace, so references, notes and progress live in one place.</p>
+              <div class="tag-row"><span class="tag">Notion</span><span class="tag">Integration</span><span class="tag">Workflow</span></div>
             </article>
+            <article class="card reveal">
+              <h3>One-on-one cloud training</h3>
+              <p>AWS and Azure sessions built around the learner's goals, with plain-English explanations.</p>
+              <div class="tag-row"><span class="tag">AWS</span><span class="tag">Azure</span><span class="tag">Training</span></div>
+            </article>
+            <article class="card reveal">
+              <h3>Linux and software environment fixes</h3>
+              <p>Diagnosed and resolved a tricky Linux software installation for a client.</p>
+              <div class="tag-row"><span class="tag">Linux</span><span class="tag">Troubleshooting</span></div>
+            </article>
+            <!--
+              ADD A CASE STUDY HERE once a client is happy to be named.
+              Suggested format: the problem, what was built, and the result (hours saved, errors avoided).
+
+            <article class="card reveal">
+              <h3>CLIENT OR INDUSTRY: SHORT HEADLINE</h3>
+              <p>The problem, what was delivered, and the measurable result.</p>
+              <div class="tag-row"><span class="tag">TAG</span><span class="tag">TAG</span></div>
+            </article>
+            -->
           </div>
-        </section>
+        </div>
+      </section>
 
-        <section class="section">
+      <section class="section section-alt">
+        <div class="container">
           <div class="section-head">
-            <p class="kicker">Research</p>
-            <h2>Research projects</h2>
+            <p class="eyebrow">Engineering background</p>
+            <h2>Systems where reliability matters</h2>
+            <p class="lead">Before and alongside client work, I've built software for clinical and research environments, where mistakes are costly and security is non-negotiable.</p>
           </div>
-
-          <div class="stack-grid">
-            <article class="detail-card">
-              <h2>Australian Cancer Data Network</h2>
-              <p>
-                Worked across the development, deployment, and maintenance of the Australian Cancer Data
-                Network, supporting clinical data infrastructure, research tooling, and coordinated
-                software delivery.
-              </p>
-              <ul>
-                <li>Network-scale software development and maintenance</li>
-                <li>Clinical data tooling and dashboard support</li>
-                <li>Collaboration across research and technical teams</li>
-              </ul>
-              <div class="card-links">
-                <a class="inline-link" href="https://australian-cancer-data.network/" target="_blank" rel="noreferrer">
-                  View ACDN
-                </a>
-              </div>
+          <div class="grid grid-2">
+            <article class="card reveal">
+              <h3>Australian Cancer Data Network</h3>
+              <p>Development, deployment and maintenance of a national clinical data network, supporting research tooling and coordinated delivery across multiple sites.</p>
+              <a class="text-link" href="https://australian-cancer-data.network/" target="_blank" rel="noreferrer">View ACDN <span class="arrow" aria-hidden="true">&rarr;</span></a>
             </article>
-
-            <article class="detail-card">
-              <h2>AusCAT</h2>
-              <p>
-                Played a leading role in the AusCAT network stack, including federated learning evaluation,
-                deployment support, and the engineering work needed to make distributed medical research
-                systems practical.
-              </p>
-              <ul>
-                <li>Evaluation of federated learning tools and strategies</li>
-                <li>Engineering support for research network infrastructure</li>
-                <li>Software coordination across a multi-site technical environment</li>
-              </ul>
-              <div class="card-links">
-                <a class="inline-link" href="https://australian-cancer-data.network/auscat.html" target="_blank" rel="noreferrer">
-                  View AusCAT
-                </a>
-              </div>
+            <article class="card reveal">
+              <h3>AusCAT federated learning</h3>
+              <p>Led engineering on the AusCAT network stack, including evaluating federated learning tools that let hospitals train AI models without sharing patient data.</p>
+              <a class="text-link" href="https://australian-cancer-data.network/auscat.html" target="_blank" rel="noreferrer">View AusCAT <span class="arrow" aria-hidden="true">&rarr;</span></a>
             </article>
-
-            <article class="detail-card">
-              <h2>Clinical dashboards and treatment tooling</h2>
-              <p>
-                Designed pipelines for radiation toxicity analysis and helped develop dashboard tools for
-                treatment prescription review and data inspection across clinical networks.
-              </p>
-              <ul>
-                <li>Dashboard tooling for treatment prescription analysis</li>
-                <li>Data overview systems for inspecting cancer cohort data</li>
-                <li>Research-facing internal tools built for clarity and repeatability</li>
-              </ul>
+            <article class="card reveal">
+              <h3>Clinical dashboards &amp; data pipelines</h3>
+              <p>Pipelines for radiation toxicity analysis and dashboards for treatment prescription review and cohort data inspection.</p>
+              <div class="tag-row"><span class="tag">Python</span><span class="tag">Dashboards</span><span class="tag">Data</span></div>
             </article>
-
-            <article class="detail-card">
-              <h2>Radiotherapy and medical AI publications</h2>
-              <p>
-                Research output connected to this work includes publications in radiotherapy software,
-                medical imaging, federated learning, and clinical AI.
-              </p>
-              <div class="card-links">
-                <a class="inline-link" href="https://doi.org/10.1016/j.softx.2024.102010" target="_blank" rel="noreferrer">
-                  PyDicer paper
-                </a>
-                <a class="inline-link" href="https://doi.org/10.1016/j.radonc.2023.109629" target="_blank" rel="noreferrer">
-                  Outcome prediction review
-                </a>
-                <a class="inline-link" href="https://doi.org/10.1167/tvst.10.7.9" target="_blank" rel="noreferrer">
-                  Retinal degeneration paper
-                </a>
-              </div>
+            <article class="card reveal">
+              <h3>Test automation &amp; CI/CD</h3>
+              <p>Automated API and UI testing with Postman, Selenium and Azure DevOps for practice management software at Clinic to Cloud.</p>
+              <div class="tag-row"><span class="tag">QA automation</span><span class="tag">CI/CD</span></div>
             </article>
           </div>
-        </section>
+        </div>
+      </section>
 
-        <section class="section">
+      <section class="section">
+        <div class="container">
           <div class="section-head">
-            <p class="kicker">Open Source</p>
-            <h2>Open-source and community work</h2>
+            <p class="eyebrow">Open source</p>
+            <h2>Public code and community</h2>
           </div>
-
-          <div class="stack-grid">
-            <article class="detail-card">
-              <h2>PyDicer</h2>
-              <p>
-                Significant contributor to the open-source PyDicer project, a Python library for
-                conversion and analysis of radiotherapy DICOM data used in research workflows.
-              </p>
-              <ul>
-                <li>Open-source radiotherapy data conversion and analysis tooling</li>
-                <li>Standardisation of research data pipelines</li>
-                <li>Direct overlap between engineering, healthcare, and research work</li>
-              </ul>
-              <div class="card-links">
-                <a class="inline-link" href="https://github.com/AustralianCancerDataNetwork/pydicer" target="_blank" rel="noreferrer">
-                  GitHub repository
-                </a>
-                <a class="inline-link" href="https://doi.org/10.1016/j.softx.2024.102010" target="_blank" rel="noreferrer">
-                  Publication
-                </a>
+          <div class="grid grid-2">
+            <article class="card reveal">
+              <h3>PyDicer</h3>
+              <p>Major contributor to PyDicer, an open-source Python library for converting and analysing radiotherapy DICOM data, published in <em>SoftwareX</em>.</p>
+              <div class="tag-row">
+                <a class="text-link" href="https://github.com/AustralianCancerDataNetwork/pydicer" target="_blank" rel="noreferrer">GitHub <span class="arrow" aria-hidden="true">&rarr;</span></a>
+                <a class="text-link" href="https://doi.org/10.1016/j.softx.2024.102010" target="_blank" rel="noreferrer">Paper <span class="arrow" aria-hidden="true">&rarr;</span></a>
               </div>
             </article>
-
-            <article class="detail-card">
-              <h2>Stack Overflow and django-plotly-dash community help</h2>
-              <p>
-                Public technical contributions on Stack Overflow, including answers and support related
-                to dashboard tooling such as django-plotly-dash and adjacent developer workflows.
-              </p>
-              <ul>
-                <li>Community problem-solving in public</li>
-                <li>Useful signal for practical debugging and developer support</li>
-                <li>Complements the more formal project and publication work</li>
-              </ul>
-              <div class="card-links">
-                <a class="inline-link" href="https://stackoverflow.com/users/8707337/daniel-al-mouiee" target="_blank" rel="noreferrer">
-                  Stack Overflow profile
-                </a>
-              </div>
+            <article class="card reveal">
+              <h3>Stack Overflow</h3>
+              <p>Answers and support for other developers, including dashboard tooling such as django-plotly-dash.</p>
+              <a class="text-link" href="https://stackoverflow.com/users/8707337/daniel-al-mouiee" target="_blank" rel="noreferrer">View profile <span class="arrow" aria-hidden="true">&rarr;</span></a>
             </article>
           </div>
-        </section>
+        </div>
+      </section>
 
-        <section class="section">
-          <div class="section-head">
-            <p class="kicker">Current focus</p>
-            <h2>Working on</h2>
+      <section class="section" style="padding-top: 0">
+        <div class="container">
+          <div class="cta">
+            <div>
+              <h2>Have a project in mind?</h2>
+              <p>Let's talk about what you'd like to automate and what a first stage could look like.</p>
+            </div>
+            <div class="hero-actions">
+              <a class="button button-light" href="https://www.linkedin.com/in/m-daniel-almouiee/" target="_blank" rel="noreferrer">Message me on LinkedIn <span class="arrow" aria-hidden="true">&rarr;</span></a>
+              <a class="button button-ghost-light" href="./index.html#reviews">Read client reviews</a>
+            </div>
           </div>
+        </div>
+      </section>
+    </main>
 
-          <div class="focus-grid">
-            <article class="focus-card">
-              <span>01</span>
-              <p>Medical software backend development and deployment support at SeeTreat Medical.</p>
-            </article>
-            <article class="focus-card">
-              <span>02</span>
-              <p>AI workflow tooling, practical automation, and technical systems that bridge software and operations.</p>
-            </article>
-            <article class="focus-card">
-              <span>03</span>
-              <p>Research-facing engineering, publications, and open-source work in medical imaging and radiotherapy data.</p>
-            </article>
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-about">
+            <a class="brand" href="./index.html">
+              <span class="brand-mark" aria-hidden="true">DA</span>
+              <span class="brand-text">
+                <span>Daniel Al Mouiee</span>
+                <small>AI &amp; Business Automation Engineer</small>
+              </span>
+            </a>
+            <p>Practical AI and automation for small and mid-sized businesses. Based in Macquarie Fields, working across Macarthur and South-West Sydney, and remotely Australia-wide.</p>
           </div>
-        </section>
-      </main>
-    </div>
+          <div>
+            <h3>Explore</h3>
+            <ul>
+              <li><a href="./services.html">Services</a></li>
+              <li><a href="./index.html#process">How I work</a></li>
+              <li><a href="./projects.html">Work</a></li>
+              <li><a href="./about.html">About</a></li>
+              <li><a href="./index.html#reviews">Client reviews</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3>Connect</h3>
+            <ul>
+              <li><a href="https://www.linkedin.com/in/m-daniel-almouiee/" target="_blank" rel="noreferrer">LinkedIn</a></li>
+              <li><a href="https://www.airtasker.com/users/03187c625e74-p-33696866/" target="_blank" rel="noreferrer">Airtasker</a></li>
+              <li><a href="https://github.com/dalmouiee/" target="_blank" rel="noreferrer">GitHub</a></li>
+              <li><a href="https://scholar.google.com/citations?user=h6W_cNIAAAAJ&amp;hl=en" target="_blank" rel="noreferrer">Google Scholar</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>&copy; <span data-year>2026</span> Daniel Al Mouiee. ABN-registered sole trader.</span>
+          <span>Macquarie Fields NSW &middot; Remote Australia-wide</span>
+        </div>
+      </div>
+    </footer>
+
+    <script src="./site.js" defer></script>
   </body>
 </html>
