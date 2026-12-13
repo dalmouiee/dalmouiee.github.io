@@ -1757,3 +1757,352 @@ p {
     display: none;
   }
 }
+
+/* ==========================================================================
+   Mini flow diagrams (Services and Work pages)
+   ========================================================================== */
+
+.flow-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  padding: clamp(1.4rem, 2.6vw, 1.9rem);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface);
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.flow-card:hover {
+  border-color: var(--line-strong);
+  transform: translateY(-2px);
+}
+
+.flow-card p {
+  color: var(--text-2);
+  font-size: 0.98rem;
+}
+
+.flow-card .tag-row {
+  margin-top: auto;
+}
+
+.flow-card-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+}
+
+.flow-card-head .tile-num {
+  flex-shrink: 0;
+}
+
+.mini-flow {
+  display: flex;
+  align-items: center;
+  gap: 0;
+  margin: 0.4rem 0 0.35rem;
+  padding: 1.1rem 1rem;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background:
+    radial-gradient(circle at 50% 50%, rgba(34, 211, 238, 0.06), transparent 70%),
+    var(--bg-2);
+  overflow: hidden;
+}
+
+.mf-node {
+  display: grid;
+  justify-items: center;
+  gap: 0.4rem;
+  flex-shrink: 0;
+  min-width: 0;
+  text-align: center;
+}
+
+.mf-icon {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  border: 1px solid var(--line-strong);
+  background: var(--surface);
+  font-family: var(--mono);
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.mf-node small {
+  font-family: var(--mono);
+  font-size: 0.68rem;
+  color: var(--muted);
+  white-space: nowrap;
+}
+
+.mf-ai .mf-icon {
+  border-color: rgba(34, 211, 238, 0.5);
+  background: var(--grad);
+  color: #05060a;
+  box-shadow: 0 0 24px -4px rgba(34, 211, 238, 0.55);
+}
+
+.mf-ok .mf-icon {
+  border-style: dashed;
+  border-color: rgba(163, 230, 53, 0.6);
+  color: var(--lime);
+}
+
+.mf-c-red .mf-icon {
+  color: #f87171;
+}
+
+.mf-c-blue .mf-icon {
+  color: #60a5fa;
+}
+
+.mf-c-green .mf-icon {
+  color: #4ade80;
+}
+
+.mf-c-amber .mf-icon {
+  color: #fbbf24;
+}
+
+.mf-c-violet .mf-icon {
+  color: #c4b5fd;
+}
+
+.mf-link {
+  position: relative;
+  flex: 1 1 auto;
+  min-width: 18px;
+  height: 2px;
+  margin: 0 0.35rem 1.35rem;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.mf-link::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -40%;
+  width: 40%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, var(--cyan), #a78bfa, transparent);
+  animation: mf-pulse 2.2s ease-in-out infinite;
+}
+
+.mf-link:nth-of-type(2)::after {
+  animation-delay: 0.35s;
+}
+
+.mf-link:nth-of-type(3)::after {
+  animation-delay: 0.7s;
+}
+
+.mf-link:nth-of-type(4)::after {
+  animation-delay: 1.05s;
+}
+
+@keyframes mf-pulse {
+  0% {
+    left: -40%;
+  }
+  100% {
+    left: 100%;
+  }
+}
+
+/* stacked node (several sources into one) */
+.mf-stack {
+  display: grid;
+  gap: 0.4rem;
+  flex-shrink: 0;
+}
+
+.mf-stack .mf-icon {
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  font-size: 0.7rem;
+}
+
+/* Services overview grid */
+.svc-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.svc-grid .flow-card {
+  scroll-margin-top: 100px;
+}
+
+.svc-grid .flow-card h2 {
+  font-size: clamp(1.4rem, 2.2vw, 1.75rem);
+  letter-spacing: -0.03em;
+}
+
+/* Engagement steps (compact) */
+.steps-inline {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  overflow: hidden;
+  background: var(--line);
+}
+
+.steps-inline > div {
+  display: grid;
+  gap: 0.5rem;
+  align-content: start;
+  padding: 1.6rem;
+  background: var(--surface);
+}
+
+.steps-inline .tile-num {
+  color: var(--cyan);
+}
+
+.steps-inline p {
+  color: var(--text-2);
+  font-size: 0.96rem;
+}
+
+/* Work page: results line */
+.result {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  font-size: 0.92rem;
+  color: var(--text);
+}
+
+.result::before {
+  content: "\2713";
+  display: grid;
+  place-items: center;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: rgba(163, 230, 53, 0.14);
+  color: var(--lime);
+  font-size: 0.7rem;
+  flex-shrink: 0;
+}
+
+.section-tight {
+  padding-top: clamp(2rem, 5vw, 3.5rem);
+}
+
+@media (max-width: 900px) {
+  .svc-grid,
+  .steps-inline {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 420px) {
+  .mf-icon {
+    width: 36px;
+    height: 36px;
+    font-size: 0.7rem;
+  }
+
+  .mf-node small {
+    font-size: 0.62rem;
+  }
+
+  .mini-flow {
+    padding: 1rem 0.75rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mf-link::after {
+    animation: none;
+    left: 30%;
+  }
+}
+
+/* ---------- Mini flow: one-time "build" when a card first scrolls into view ----------
+   site.js gives each node and link a --step index. The .reveal observer only fires
+   once per card, so the sequence plays on first view and then stays static. */
+
+.js .reveal .mini-flow .mf-node,
+.js .reveal .mini-flow .mf-stack {
+  opacity: 0;
+  transform: translateY(8px) scale(0.85);
+}
+
+.js .reveal .mini-flow .mf-link {
+  transform: scaleX(0);
+  transform-origin: left center;
+}
+
+.js .reveal .mini-flow .mf-link::after {
+  animation-play-state: paused;
+  opacity: 0;
+}
+
+.js .reveal.is-visible .mini-flow .mf-node,
+.js .reveal.is-visible .mini-flow .mf-stack {
+  animation: mf-pop 0.55s cubic-bezier(0.2, 0.8, 0.2, 1.2) forwards;
+  animation-delay: calc(0.35s + var(--step, 0) * 0.32s);
+}
+
+.js .reveal.is-visible .mini-flow .mf-link {
+  animation: mf-draw 0.4s ease-out forwards;
+  animation-delay: calc(0.35s + var(--step, 0) * 0.32s);
+}
+
+.js .reveal.is-visible .mini-flow .mf-link::after {
+  animation-play-state: running;
+  opacity: 1;
+  transition: opacity 0.3s ease calc(0.6s + var(--total, 4) * 0.32s);
+}
+
+.js .reveal.is-visible .mini-flow .mf-ai .mf-icon,
+.js .reveal.is-visible .mini-flow .mf-ok .mf-icon {
+  animation: mf-glow 0.9s ease-out forwards;
+  animation-delay: calc(0.45s + var(--step, 0) * 0.32s);
+}
+
+@keyframes mf-pop {
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes mf-draw {
+  to {
+    transform: scaleX(1);
+  }
+}
+
+@keyframes mf-glow {
+  0% {
+    box-shadow: 0 0 0 0 rgba(34, 211, 238, 0.7);
+  }
+  100% {
+    box-shadow: 0 0 24px -4px rgba(34, 211, 238, 0.55), 0 0 0 10px rgba(34, 211, 238, 0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .js .reveal .mini-flow .mf-node,
+  .js .reveal .mini-flow .mf-stack,
+  .js .reveal .mini-flow .mf-link {
+    opacity: 1;
+    transform: none;
+    animation: none;
+  }
+}
