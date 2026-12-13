@@ -2031,3 +2031,78 @@ p {
     left: 30%;
   }
 }
+
+/* ---------- Mini flow: one-time "build" when a card first scrolls into view ----------
+   site.js gives each node and link a --step index. The .reveal observer only fires
+   once per card, so the sequence plays on first view and then stays static. */
+
+.js .reveal .mini-flow .mf-node,
+.js .reveal .mini-flow .mf-stack {
+  opacity: 0;
+  transform: translateY(8px) scale(0.85);
+}
+
+.js .reveal .mini-flow .mf-link {
+  transform: scaleX(0);
+  transform-origin: left center;
+}
+
+.js .reveal .mini-flow .mf-link::after {
+  animation-play-state: paused;
+  opacity: 0;
+}
+
+.js .reveal.is-visible .mini-flow .mf-node,
+.js .reveal.is-visible .mini-flow .mf-stack {
+  animation: mf-pop 0.55s cubic-bezier(0.2, 0.8, 0.2, 1.2) forwards;
+  animation-delay: calc(0.35s + var(--step, 0) * 0.32s);
+}
+
+.js .reveal.is-visible .mini-flow .mf-link {
+  animation: mf-draw 0.4s ease-out forwards;
+  animation-delay: calc(0.35s + var(--step, 0) * 0.32s);
+}
+
+.js .reveal.is-visible .mini-flow .mf-link::after {
+  animation-play-state: running;
+  opacity: 1;
+  transition: opacity 0.3s ease calc(0.6s + var(--total, 4) * 0.32s);
+}
+
+.js .reveal.is-visible .mini-flow .mf-ai .mf-icon,
+.js .reveal.is-visible .mini-flow .mf-ok .mf-icon {
+  animation: mf-glow 0.9s ease-out forwards;
+  animation-delay: calc(0.45s + var(--step, 0) * 0.32s);
+}
+
+@keyframes mf-pop {
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes mf-draw {
+  to {
+    transform: scaleX(1);
+  }
+}
+
+@keyframes mf-glow {
+  0% {
+    box-shadow: 0 0 0 0 rgba(34, 211, 238, 0.7);
+  }
+  100% {
+    box-shadow: 0 0 24px -4px rgba(34, 211, 238, 0.55), 0 0 0 10px rgba(34, 211, 238, 0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .js .reveal .mini-flow .mf-node,
+  .js .reveal .mini-flow .mf-stack,
+  .js .reveal .mini-flow .mf-link {
+    opacity: 1;
+    transform: none;
+    animation: none;
+  }
+}

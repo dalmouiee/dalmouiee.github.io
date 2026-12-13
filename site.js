@@ -32,7 +32,16 @@
     window.addEventListener("scroll", onScroll, { passive: true });
   }
 
-  // Reveal on scroll
+  // Number each step of the mini flow diagrams so CSS can play them in sequence
+  document.querySelectorAll(".mini-flow").forEach(function (flow) {
+    var steps = flow.children;
+    for (var i = 0; i < steps.length; i++) {
+      steps[i].style.setProperty("--step", i);
+    }
+    flow.style.setProperty("--total", steps.length);
+  });
+
+  // Reveal on scroll (each element animates once, on first view)
   var items = document.querySelectorAll(".reveal");
   if ("IntersectionObserver" in window) {
     var observer = new IntersectionObserver(
