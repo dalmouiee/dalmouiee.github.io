@@ -23,7 +23,7 @@
       href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800&family=Geist+Mono:wght@400;500&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="./styles.css?v=3" />
+    <link rel="stylesheet" href="./styles.css?v=4" />
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
@@ -57,165 +57,68 @@
         <div class="container">
           <p class="eyebrow">Services</p>
           <h1>AI and automation, <em>built to be useful.</em></h1>
-          <p class="lead">
-            Commercially useful AI over novelty. Each service below can be delivered as a fixed-price
-            stage, starting with a short discovery so we only build what's worth building.
-          </p>
+          <p class="lead">Six ways I help small and mid-sized businesses. Each one can start as a short, fixed-price stage.</p>
         </div>
       </section>
 
-      <section>
+      <section class="section section-tight">
         <div class="container">
-          <article class="service-row" id="ai-assistants">
-            <div>
-              <h2>AI agents &amp; assistants</h2>
-              <p class="muted">Assistants that take the repetitive parts of communication and knowledge work off your plate, with you staying in control.</p>
-            </div>
-            <div class="examples">
-              <h3>For example</h3>
-              <ul class="check-list">
-                <li>An email assistant that triages your inbox and drafts replies in your tone</li>
-                <li>A Q&amp;A assistant over your policies, price lists and past jobs</li>
-                <li>Agents that prepare quotes, summaries or reports for you to approve</li>
-                <li>Built on Claude and other leading models, using your existing accounts</li>
-              </ul>
-            </div>
-          </article>
-
-          <article class="service-row" id="automation">
-            <div>
-              <h2>Business process automation</h2>
-              <p class="muted">Turn the steps you repeat every day into workflows that run on their own and tell you when they need you.</p>
-            </div>
-            <div class="examples">
-              <h3>For example</h3>
-              <ul class="check-list">
-                <li>Lead capture from web forms and email straight into your CRM</li>
-                <li>Automatic follow-ups, reminders and onboarding sequences</li>
-                <li>Invoice, quote and document generation</li>
-                <li>Weekly reporting pulled together from several systems</li>
-              </ul>
-            </div>
-          </article>
-
-          <article class="service-row" id="integrations">
-            <div>
-              <h2>Systems &amp; CRM integration</h2>
-              <p class="muted">Get your tools talking to each other, and clean up the data that's built up along the way.</p>
-            </div>
-            <div class="examples">
-              <h3>For example</h3>
-              <ul class="check-list">
-                <li>Xero, Notion, Gmail, Odoo, Pipedrive, HubSpot and Zapier integrations</li>
-                <li>Contact and client data clean-up with a full change log</li>
-                <li>Custom API integrations where off-the-shelf connectors fall short</li>
-                <li>MCP integrations that let AI assistants work safely with your systems</li>
-              </ul>
-            </div>
-          </article>
-
-          <article class="service-row" id="secure-ai">
-            <div>
-              <h2>Secure AI adoption</h2>
-              <p class="muted">Use AI with confidence. Sensible guardrails, so your team gets the benefits without putting client data at risk.</p>
-            </div>
-            <div class="examples">
-              <h3>For example</h3>
-              <ul class="check-list">
-                <li>Choosing the right AI tools and plans for your business</li>
-                <li>Least-privilege, read-only access set-ups for connectors</li>
-                <li>A simple AI use policy your team can actually follow</li>
-                <li>Review of existing automations and who can access what</li>
-              </ul>
-            </div>
-          </article>
-
-          <article class="service-row" id="proof-of-concept">
-            <div>
-              <h2>Proof of concepts</h2>
-              <p class="muted">See it working on your own data before you commit. Short, fixed-scope pilots with honest results.</p>
-            </div>
-            <div class="examples">
-              <h3>For example</h3>
-              <ul class="check-list">
-                <li>A two to four week pilot of one high-value idea</li>
-                <li>Clear success measures agreed up front</li>
-                <li>A short write-up of what worked, what didn't and what it would cost to scale</li>
-              </ul>
-            </div>
-          </article>
-
-          <article class="service-row" id="workshops">
-            <div>
-              <h2>Workshops &amp; training</h2>
-              <p class="muted">Practical, hands-on sessions for owners and teams who want to use AI well.</p>
-            </div>
-            <div class="examples">
-              <h3>For example</h3>
-              <ul class="check-list">
-                <li>Getting more from AI assistants in day-to-day work</li>
-                <li>Python, data and cloud fundamentals for non-specialists</li>
-                <li>Handover training for anything I build for you</li>
-              </ul>
-            </div>
-          </article>
-
-          <article class="service-row" id="architecture">
-            <div>
-              <h2>Technical architecture &amp; troubleshooting</h2>
-              <p class="muted">A second pair of experienced eyes on systems that have grown messy, fragile or expensive.</p>
-            </div>
-            <div class="examples">
-              <h3>For example</h3>
-              <ul class="check-list">
-                <li>Cloud, Docker and deployment fixes</li>
-                <li>Replacing brittle no-code workflows with maintainable code</li>
-                <li>Architecture reviews and plain-English recommendations</li>
-              </ul>
-            </div>
-          </article>
+          <div class="svc-grid">
+            <article class="flow-card reveal" id="ai-assistants">
+              <div class="flow-card-head"><h2>AI agents &amp; assistants</h2><span class="tile-num">01</span></div>
+              <p>Assistants that sort your inbox, answer common questions and draft replies in your voice. You approve before anything goes out.</p>
+              <div class="mini-flow" aria-hidden="true"><div class="mf-node mf-c-red"><span class="mf-icon">M</span><small>inbox</small></div><i class="mf-link"></i><div class="mf-node mf-ai"><span class="mf-icon">AI</span><small>assistant</small></div><i class="mf-link"></i><div class="mf-node mf-ok"><span class="mf-icon">&#10003;</span><small>you approve</small></div></div>
+              <div class="tag-row"><span class="tag">Email assistant</span><span class="tag">Document Q&amp;A</span><span class="tag">Claude</span></div>
+            </article>
+            <article class="flow-card reveal" id="automation">
+              <div class="flow-card-head"><h2>Process automation</h2><span class="tile-num">02</span></div>
+              <p>The steps you repeat every day, such as quotes, invoices, follow-ups and reports, running on their own.</p>
+              <div class="mini-flow" aria-hidden="true"><div class="mf-node mf-c-blue"><span class="mf-icon">&#9998;</span><small>web form</small></div><i class="mf-link"></i><div class="mf-node mf-c-violet"><span class="mf-icon">&#8635;</span><small>workflow</small></div><i class="mf-link"></i><div class="mf-node mf-c-green"><span class="mf-icon">$</span><small>invoice</small></div><i class="mf-link"></i><div class="mf-node mf-c-amber"><span class="mf-icon">@</span><small>follow-up</small></div></div>
+              <div class="tag-row"><span class="tag">Lead capture</span><span class="tag">Invoicing</span><span class="tag">Reporting</span></div>
+            </article>
+            <article class="flow-card reveal" id="integrations">
+              <div class="flow-card-head"><h2>Systems &amp; CRM integration</h2><span class="tile-num">03</span></div>
+              <p>Xero, Notion, Gmail, Odoo and your CRM kept in sync, with messy data cleaned up and every change logged.</p>
+              <div class="mini-flow" aria-hidden="true"><div class="mf-node mf-c-green"><span class="mf-icon">X</span><small>Xero</small></div><i class="mf-link"></i><div class="mf-node mf-ai"><span class="mf-icon">&#8644;</span><small>sync</small></div><i class="mf-link"></i><div class="mf-node "><span class="mf-icon">N</span><small>Notion</small></div><i class="mf-link"></i><div class="mf-node mf-c-blue"><span class="mf-icon">CRM</span><small>HubSpot</small></div></div>
+              <div class="tag-row"><span class="tag">Xero</span><span class="tag">Notion</span><span class="tag">Odoo</span><span class="tag">MCP</span></div>
+            </article>
+            <article class="flow-card reveal" id="secure-ai">
+              <div class="flow-card-head"><h2>Secure AI adoption</h2><span class="tile-num">04</span></div>
+              <p>Choose the right AI tools, lock down access and give your team a simple policy they will actually follow.</p>
+              <div class="mini-flow" aria-hidden="true"><div class="mf-node mf-c-amber"><span class="mf-icon">&#9881;</span><small>your data</small></div><i class="mf-link"></i><div class="mf-node mf-ok"><span class="mf-icon">R/O</span><small>read-only</small></div><i class="mf-link"></i><div class="mf-node mf-ai"><span class="mf-icon">AI</span><small>assistant</small></div></div>
+              <div class="tag-row"><span class="tag">Least privilege</span><span class="tag">AI policy</span><span class="tag">Access review</span></div>
+            </article>
+            <article class="flow-card reveal" id="proof-of-concept">
+              <div class="flow-card-head"><h2>Proof of concepts</h2><span class="tile-num">05</span></div>
+              <p>Try one high-value idea on your real data in a few weeks, with clear success measures, before committing to a full build.</p>
+              <div class="mini-flow" aria-hidden="true"><div class="mf-node mf-c-violet"><span class="mf-icon">?</span><small>idea</small></div><i class="mf-link"></i><div class="mf-node mf-ai"><span class="mf-icon">PoC</span><small>2&ndash;4 wk pilot</small></div><i class="mf-link"></i><div class="mf-node mf-ok"><span class="mf-icon">&#10003;</span><small>results</small></div></div>
+              <div class="tag-row"><span class="tag">Fixed scope</span><span class="tag">Real data</span><span class="tag">Honest results</span></div>
+            </article>
+            <article class="flow-card reveal" id="workshops">
+              <div class="flow-card-head"><h2>Workshops &amp; training</h2><span class="tile-num">06</span></div>
+              <p>Hands-on sessions that get owners and teams using AI well, plus proper handover for anything I build.</p>
+              <div class="mini-flow" aria-hidden="true"><div class="mf-node mf-c-amber"><span class="mf-icon">&#9733;</span><small>workshop</small></div><i class="mf-link"></i><div class="mf-node mf-c-blue"><span class="mf-icon">&#9998;</span><small>hands-on</small></div><i class="mf-link"></i><div class="mf-node mf-ok"><span class="mf-icon">&#10003;</span><small>confident team</small></div></div>
+              <div class="tag-row"><span class="tag">AI basics</span><span class="tag">Cloud &amp; Python</span><span class="tag">Handover</span></div>
+            </article>
+          </div>
         </div>
       </section>
 
-      <section class="section">
+      <section class="section section-alt">
         <div class="container">
           <div class="section-head">
-            <p class="eyebrow">Engagements</p>
-            <h2>Ways to work together</h2>
+            <p class="eyebrow">Ways to work together</p>
+            <h2>Start small. <em>Scale what works.</em></h2>
           </div>
-          <div class="grid grid-3">
-            <article class="card reveal">
-              <h3>Discovery</h3>
-              <p>A short, fixed-price review of how your business runs today and where AI or automation will pay off.</p>
-              <ul>
-                <li>Workflow and systems review</li>
-                <li>Prioritised opportunities</li>
-                <li>Costs, risks and next steps</li>
-              </ul>
-            </article>
-            <article class="card reveal">
-              <h3>Fixed-price stage</h3>
-              <p>A clearly scoped piece of work, such as a proof of concept or an integration, with a set price and deliverable.</p>
-              <ul>
-                <li>Agreed scope and assumptions</li>
-                <li>Regular check-ins</li>
-                <li>Documentation and handover</li>
-              </ul>
-            </article>
-            <article class="card reveal">
-              <h3>Ongoing support</h3>
-              <p>Hourly support for improvements, troubleshooting and new ideas once your systems are running.</p>
-              <ul>
-                <li>Flexible, as-needed hours</li>
-                <li>Monitoring and fixes</li>
-                <li>Training for new staff</li>
-              </ul>
-            </article>
+          <div class="steps-inline reveal">
+            <div><span class="tile-num">01 / Discovery</span><h3>Find the quick wins</h3><p>A short, fixed-price review of how you work today, with priorities, costs and risks.</p></div>
+            <div><span class="tile-num">02 / Fixed-price stage</span><h3>Build one thing well</h3><p>A clearly scoped proof of concept or integration with a set price and deliverable.</p></div>
+            <div><span class="tile-num">03 / Ongoing support</span><h3>Keep it running</h3><p>Flexible hourly help for fixes, improvements and training new staff.</p></div>
           </div>
         </div>
       </section>
 
-      <section class="section section-alt" id="faq">
+      <section class="section" id="faq">
         <div class="container">
           <div class="section-head">
             <p class="eyebrow">FAQ</p>
@@ -224,35 +127,30 @@
           <div class="faq">
             <details>
               <summary>How much does a project cost?</summary>
-              <p>It depends on scope, which is why work is split into stages. Well-defined stages are quoted at a fixed price, so you know the cost before we start. Open-ended or exploratory work is billed hourly with an agreed cap.</p>
+              <p>Well-defined stages are quoted at a fixed price, so you know the cost before we start. Exploratory work is billed hourly with an agreed cap.</p>
             </details>
             <details>
               <summary>Do I need to be technical?</summary>
-              <p>Not at all. I explain options in plain English, handle the technical side, and leave you with documentation and training so your team can use what's built.</p>
+              <p>No. I explain options in plain English, handle the technical side and leave you with documentation and training.</p>
             </details>
             <details>
               <summary>Is it safe to connect AI to my business data?</summary>
-              <p>It can be, if it's done carefully. I use least-privilege, read-only access wherever possible, keep people in the loop for anything customer-facing, avoid destructive changes, and keep a log of any data I change.</p>
+              <p>It can be, if it's done carefully. I use read-only access wherever possible, keep people in the loop for anything customer-facing and log any data I change.</p>
             </details>
             <details>
-              <summary>What if AI isn't the right fit?</summary>
-              <p>Then I'll say so. Sometimes a simple automation, a better process or a different tool is the right answer, and that's what you'll be told.</p>
-            </details>
-            <details>
-              <summary>Do you work with businesses outside Sydney?</summary>
-              <p>Yes. Most of the work can be done remotely, so I work with businesses across Australia as well as locally in Macarthur and South-West Sydney.</p>
+              <summary>Do you work outside Sydney?</summary>
+              <p>Yes. I meet in person across Macarthur and South-West Sydney and work remotely with businesses anywhere in Australia.</p>
             </details>
           </div>
         </div>
       </section>
 
-      <section class="section" id="contact">
+      <section class="section" id="contact" style="padding-top: 0">
         <div class="container">
-          <div class="cta">
-            <div>
-              <h2>Not sure where to start?</h2>
-              <p>That's what the free 30-minute chat is for. Tell me what's slowing you down and I'll suggest a sensible first step.</p>
-            </div>
+          <div class="cta reveal">
+            <p class="eyebrow">Not sure where to start?</p>
+            <h2>Let's find your <em>first quick win.</em></h2>
+            <p>Tell me what's slowing you down and I'll suggest a sensible first step. The first 30-minute chat is free.</p>
             <div class="hero-actions">
               <a class="button button-light" href="https://www.linkedin.com/in/m-daniel-almouiee/" target="_blank" rel="noreferrer">Message me on LinkedIn <span class="arrow" aria-hidden="true">&rarr;</span></a>
               <a class="button button-ghost-light" href="https://www.airtasker.com/users/03187c625e74-p-33696866/" target="_blank" rel="noreferrer">Hire on Airtasker</a>
@@ -302,6 +200,6 @@
       </div>
     </footer>
 
-    <script src="./site.js?v=3" defer></script>
+    <script src="./site.js?v=4" defer></script>
   </body>
 </html>
