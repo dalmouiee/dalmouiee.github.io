@@ -2431,3 +2431,58 @@ p {
   display: inline;
   font-size: inherit;
 }
+
+/* Network diagrams (Work page: ACDN, federated learning) */
+.net-card {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  gap: clamp(1.2rem, 3vw, 2.5rem);
+  align-items: center;
+}
+.net-card-flip .net-copy { order: 2; }
+.net-copy { display: flex; flex-direction: column; gap: 0.85rem; }
+.net-copy .tag-row { margin-top: 0.25rem; }
+.net-ref { font-family: var(--mono); font-size: 0.8rem !important; color: #8a90a2 !important; }
+.net-diagram { width: 100%; height: auto; display: block; overflow: visible; }
+.net-diagram text { font-family: var(--mono); text-anchor: middle; fill: var(--text-2, #c5cad6); }
+.net-diagram .nd-left { text-anchor: start; }
+.nd-t { font-size: 11px; font-weight: 600; fill: #f4f6fb !important; }
+.nd-sub { font-size: 9px; fill: #8a90a2 !important; }
+.nd-hub-t { font-size: 16px; font-weight: 700; fill: #07080c !important; }
+.nd-hub + .nd-hub-t + .nd-sub { fill: #0c2a24 !important; }
+.nd-hub { fill: url(#ndg1); stroke: rgba(255, 255, 255, 0.35); stroke-width: 1; }
+.nd-site { fill: #11141c; stroke: rgba(255, 255, 255, 0.16); stroke-width: 1; }
+.nd-new .nd-site { stroke-dasharray: 4 4; stroke: rgba(134, 239, 172, 0.6); fill: rgba(34, 197, 94, 0.06); }
+.nd-chip { fill: rgba(34, 211, 238, 0.12); stroke: rgba(34, 211, 238, 0.35); stroke-width: 0.8; }
+.nd-chip-t { font-size: 9px; fill: #67e8f9 !important; }
+.nd-ring { fill: none; stroke: rgba(255, 255, 255, 0.14); stroke-width: 1; stroke-dasharray: 3 5; }
+.nd-spoke { fill: none; stroke: rgba(34, 211, 238, 0.45); stroke-width: 1.4; }
+.nd-spoke-out { stroke: rgba(74, 222, 128, 0.45); }
+.nd-spoke-new { stroke: rgba(134, 239, 172, 0.5); stroke-dasharray: 0.03 0.03; }
+.nd-dot, .nd-dot-static { fill: #22d3ee; }
+.nd-dot.nd-dot-out, .nd-dot-static.nd-dot-out { fill: #4ade80; }
+.nd-lock { fill: #86efac !important; }
+/* the FL hub reuses the gradient defined in the ACDN diagram; give it its own fallback */
+.net-card-flip .nd-hub { fill: url(#ndg1); }
+
+/* Build once on first view */
+.js .reveal .net-diagram .nd-node,
+.js .reveal .net-diagram .nd-fade { opacity: 0; transform: scale(0.85); transform-box: fill-box; transform-origin: center; transition: opacity 0.5s ease, transform 0.5s cubic-bezier(.2,.8,.2,1); transition-delay: calc(var(--d, 0) * 140ms); }
+.js .reveal .net-diagram .nd-spoke { stroke-dashoffset: 1; stroke-dasharray: 1; transition: stroke-dashoffset 0.6s ease; transition-delay: calc(var(--d, 0) * 140ms); }
+.js .reveal .net-diagram .nd-spoke-new { stroke-dasharray: 0.03 0.03; stroke-dashoffset: 0; opacity: 0; transition: opacity 0.6s ease; transition-delay: calc(var(--d, 0) * 140ms); }
+.js .reveal.is-visible .net-diagram .nd-spoke-new { opacity: 1; }
+.js .reveal .net-diagram .nd-dot { opacity: 0; transition: opacity 0.6s ease 1.5s; }
+.js .reveal.is-visible .net-diagram .nd-node,
+.js .reveal.is-visible .net-diagram .nd-fade { opacity: 1; transform: none; }
+.js .reveal.is-visible .net-diagram .nd-spoke { stroke-dashoffset: 0; }
+.js .reveal.is-visible .net-diagram .nd-dot { opacity: 1; }
+
+@media (max-width: 860px) {
+  .net-card { grid-template-columns: 1fr; }
+  .net-card-flip .net-copy { order: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .net-diagram .nd-dot { display: none; }
+  .js .reveal .net-diagram .nd-node, .js .reveal .net-diagram .nd-fade, .js .reveal .net-diagram .nd-spoke { transition: none; }
+}

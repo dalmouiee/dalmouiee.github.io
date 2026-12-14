@@ -1,6 +1,6 @@
 # AI Armour website
 
-Website for AI Armour (secure AI and business automation), a registered business name of Daniel Al Mouiee. Plain HTML and CSS served by GitHub Pages, with no build step.
+Website for AI Armour (secure AI and business automation) (ABN 61 201 206 674, Sydney). Plain HTML and CSS served by GitHub Pages, with no build step.
 
 ## Pages
 
