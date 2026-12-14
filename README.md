@@ -1,6 +1,6 @@
-# dalmouiee.github.io
+# AI Armour website
 
-Website for Daniel Al Mouiee, AI & Business Automation Engineer. Plain HTML and CSS served by GitHub Pages, with no build step.
+Website for AI Armour (secure AI and business automation), a registered business name of Daniel Al Mouiee. Plain HTML and CSS served by GitHub Pages, with no build step.
 
 ## Pages
 
@@ -25,3 +25,11 @@ In `projects.html`, copy an existing card (see the `ADD A CASE STUDY HERE` comme
 ## Cache busting
 
 `styles.css` and `site.js` are linked with a `?v=N` query string. Bump the number on every page when you change either file so visitors don't get a stale cached copy.
+
+## Brand
+
+- **Logo mark:** `assets/logo-mark.svg`, an AI core (lime hexagon) protected by six gradient armour plates. It is inlined in the header and footer; each inline copy uses its own gradient id.
+- **Favicon / app icon:** `favicon.svg` (mark on a dark rounded tile) and `assets/apple-touch-icon.png` (180×180).
+- **Colours:** background `#07080c`, gradient `#22d3ee` → `#818cf8` → `#c084fc`, accent lime `#a3e635`.
+- **Type:** Geist (headings and body) and Geist Mono (labels). In the wordmark, "AI" is set in Geist Mono with the gradient so the capital I has bars and never reads as "AL".
+- Keep AI wording vendor-neutral: say "AI agents", or list ChatGPT, Claude and Gemini together.

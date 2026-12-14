@@ -163,14 +163,25 @@ a {
 .brand-mark {
   display: grid;
   place-items: center;
-  width: 34px;
-  height: 34px;
-  border-radius: 10px;
-  background: var(--grad);
-  color: #05060a;
-  font-family: var(--mono);
-  font-size: 0.8rem;
-  font-weight: 700;
+  width: 36px;
+  height: 36px;
+  flex-shrink: 0;
+  transition: transform 0.4s cubic-bezier(0.2, 0.8, 0.2, 1.2);
+}
+
+.brand-svg {
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+.brand:hover .brand-mark {
+  transform: rotate(60deg);
+}
+
+.brand-text span {
+  font-size: 1.05rem;
+  letter-spacing: -0.03em;
 }
 
 .brand-text span {
@@ -2403,4 +2414,20 @@ p {
   .js .pipeline-wrap .pipeline-loop {
     opacity: 1;
   }
+}
+
+/* Wordmark: "AI" in Geist Mono so the capital I has bars and can't read as "L" */
+.brand-ai {
+  font-family: var(--mono);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  background: var(--grad);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.brand-text .brand-name .brand-ai {
+  display: inline;
+  font-size: inherit;
 }
