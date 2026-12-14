@@ -2489,3 +2489,8 @@ p {
 
 .section-lead { color: var(--text-2); font-size: 1.05rem; max-width: 62ch; margin-top: 1rem; }
 .svc-grid .flow-card-wide { grid-column: 1 / -1; }
+.mock-row .avatar-dot { display: grid; flex-shrink: 0; color: var(--text-2); }
+.mock-row .avatar-dot svg { display: block; }
+.mock-row:nth-child(1) .avatar-dot { color: #22d3ee; }
+.mock-row:nth-child(2) .avatar-dot { color: #86efac; }
+.mock-row:nth-child(3) .avatar-dot { color: #4ade80; }
