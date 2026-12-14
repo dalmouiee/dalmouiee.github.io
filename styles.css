@@ -2486,3 +2486,6 @@ p {
   .net-diagram .nd-dot { display: none; }
   .js .reveal .net-diagram .nd-node, .js .reveal .net-diagram .nd-fade, .js .reveal .net-diagram .nd-spoke { transition: none; }
 }
+
+.section-lead { color: var(--text-2); font-size: 1.05rem; max-width: 62ch; margin-top: 1rem; }
+.svc-grid .flow-card-wide { grid-column: 1 / -1; }
