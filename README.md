@@ -31,5 +31,5 @@ In `projects.html`, copy an existing card (see the `ADD A CASE STUDY HERE` comme
 - **Logo mark:** `assets/logo-mark.svg`, an AI core (lime hexagon) protected by six gradient armour plates. It is inlined in the header and footer; each inline copy uses its own gradient id.
 - **Favicon / app icon:** `favicon.svg` (mark on a dark rounded tile) and `assets/apple-touch-icon.png` (180×180).
 - **Colours:** background `#07080c`, gradient `#22d3ee` → `#818cf8` → `#c084fc`, accent lime `#a3e635`.
-- **Type:** Geist (headings and body) and Geist Mono (labels).
+- **Type:** Geist (headings and body) and Geist Mono (labels). In the wordmark, "AI" is set in Geist Mono with the gradient so the capital I has bars and never reads as "AL".
 - Keep AI wording vendor-neutral: say "AI agents", or list ChatGPT, Claude and Gemini together.

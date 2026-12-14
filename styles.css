@@ -2415,3 +2415,19 @@ p {
     opacity: 1;
   }
 }
+
+/* Wordmark: "AI" in Geist Mono so the capital I has bars and can't read as "L" */
+.brand-ai {
+  font-family: var(--mono);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  background: var(--grad);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.brand-text .brand-name .brand-ai {
+  display: inline;
+  font-size: inherit;
+}
