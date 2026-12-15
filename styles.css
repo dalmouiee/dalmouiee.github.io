@@ -1179,6 +1179,22 @@ p {
   margin-top: 0.75rem;
 }
 
+.cta .cta-email {
+  font-size: 0.95rem;
+  color: var(--muted);
+}
+
+.cta-email a {
+  color: var(--text);
+  font-weight: 600;
+  text-decoration: none;
+  border-bottom: 1px solid var(--cyan);
+}
+
+.cta-email a:hover {
+  color: var(--cyan);
+}
+
 /* ---------- Inner page hero ---------- */
 
 .page-hero {
