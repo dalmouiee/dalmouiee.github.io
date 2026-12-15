@@ -2,6 +2,8 @@
 
 Website for AI Armour (secure AI and business automation) (ABN 61 201 206 674, Sydney). Plain HTML and CSS served by GitHub Pages, with no build step.
 
+Live at https://aiarmour.com.au (custom domain set by the `CNAME` file; aiarmour.au and aiarmour.net.au forward to it at the registrar). Contact email: hello@aiarmour.com.au.
+
 ## Pages
 
 - `index.html`: home page (hero with animated delivery pipeline, services, process, reviews, contact)
