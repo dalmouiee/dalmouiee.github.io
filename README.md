@@ -8,7 +8,7 @@ Live at https://aiarmour.com.au (custom domain set by the `CNAME` file; aiarmour
 
 - `index.html`: home page (hero with animated delivery pipeline, services, process, reviews, contact)
 - `services.html`: six service cards with mini flow diagrams, engagement types and FAQ
-- `projects.html`: featured AI enquiry assistant diagram, client work and engineering background as cards with mini flow diagrams
+- `projects.html`: featured AI business assistant diagram, client work and engineering background as cards with mini flow diagrams
 - `about.html`: background, experience and publications
 - `achievements.html`: redirects to `about.html` so old links keep working
 

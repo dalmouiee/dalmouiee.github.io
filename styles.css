@@ -2200,6 +2200,13 @@ p {
   .bento-lead .tile:last-child { grid-column: span 2; }
 }
 
+.tile .tile-price { font-family: var(--mono); font-size: 0.85rem; color: var(--muted); }
+.tile .tile-price strong { font-family: var(--sans); font-size: 1.5rem; font-weight: 800; letter-spacing: -0.03em; color: var(--lime); margin-right: 0.3rem; }
+
+/* Services: four prices */
+@media (min-width: 1101px) { .price-grid-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+@media (min-width: 641px) and (max-width: 1100px) { .price-grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
 /* Home page: security line and Quick win under the three stages */
 .process-note { margin-top: clamp(2rem, 4vw, 3rem); color: var(--text-2); }
 .process-note strong { color: var(--text); font-weight: 600; }
