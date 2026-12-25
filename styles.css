@@ -2223,7 +2223,7 @@ p {
 
 /* Home page: founder card above the reviews. The photo is 179px wide, so keep it small. */
 .reviews { grid-template-columns: repeat(3, minmax(0, 1fr)); margin-top: 1rem; }
-.founder { display: flex; align-items: center; gap: clamp(1.5rem, 3vw, 2.5rem); padding: clamp(1.5rem, 3vw, 2rem); border: 1px solid var(--line-strong); border-radius: var(--radius); background: radial-gradient(600px circle at 0% 0%, rgba(34, 211, 238, 0.12), transparent 50%), var(--surface); }
+.founder { display: flex; align-items: center; gap: clamp(1.5rem, 3vw, 2.5rem); padding: clamp(1.5rem, 3vw, 2rem); border: 1px solid var(--line-strong); border-radius: var(--radius); background: radial-gradient(600px circle at 0% 0%, rgba(34, 211, 238, 0.12), transparent 50%), radial-gradient(500px circle at 100% 100%, rgba(43, 89, 255, 0.14), transparent 50%), var(--surface); }
 .founder img { width: 140px; height: auto; flex-shrink: 0; border-radius: 16px; border: 1px solid var(--line-strong); }
 .founder h3 { margin: 0.35rem 0 0.6rem; font-size: 1.6rem; }
 .founder p:not(.tile-num) { color: var(--text-2); }
@@ -2257,6 +2257,7 @@ p {
 .cta p,
 .faq details p { max-width: var(--measure); }
 .section-head { max-width: 52rem; }
+#process .section-head { max-width: 48rem; }
 .tile p,
 .tile-lg > p,
 .flow-card p,
@@ -2265,7 +2266,6 @@ p {
 .process .deliverable,
 .quick-win div p,
 .founder p:not(.tile-num) { font-size: 1rem; }
-h1, h2 { text-wrap: balance; }
 p, .principle span { text-wrap: pretty; }
 .keep { white-space: nowrap; }
 
@@ -2273,4 +2273,15 @@ p, .principle span { text-wrap: pretty; }
 @media (min-width: 901px) {
   .process { row-gap: 0; }
   .process > li { grid-row: span 4; grid-template-rows: subgrid; }
+}
+
+/* Phones: size the hero grid to its original height, so the shorter hero keeps the same fade */
+@media (max-width: 900px) { .home .hero .bg-grid { bottom: auto; height: 1740px; } }
+
+/* Phones and tablets: teal left, dark middle, blue right, as on desktop. Sized to the
+   screen width so the two glows never overlap into one blue wash. */
+@media (max-width: 900px) {
+  .home .glow { filter: blur(15vw); }
+  .home .glow-a { width: 58vw; height: 420px; top: -150px; left: -24vw; opacity: 0.65; }
+  .home .glow-b { width: 60vw; height: 460px; top: -130px; right: -27vw; opacity: 0.55; }
 }
