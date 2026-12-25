@@ -2203,7 +2203,7 @@ p {
 }
 
 .tile .tile-price { font-family: var(--mono); font-size: 0.85rem; color: var(--muted); }
-.tile .tile-pitch { color: var(--text); font-size: 1.2rem; font-weight: 600; letter-spacing: -0.02em; }
+.tile .tile-pitch.tile-pitch { color: var(--text); font-size: 1.25rem; font-weight: 600; letter-spacing: -0.02em; }
 .tile .tile-price strong { font-family: var(--sans); font-size: 1.5rem; font-weight: 800; letter-spacing: -0.03em; color: var(--lime); margin-left: 0.2rem; }
 
 /* Services: four prices */
@@ -2226,7 +2226,7 @@ p {
 .founder { display: flex; align-items: center; gap: clamp(1.5rem, 3vw, 2.5rem); padding: clamp(1.5rem, 3vw, 2rem); border: 1px solid var(--line-strong); border-radius: var(--radius); background: radial-gradient(600px circle at 0% 0%, rgba(34, 211, 238, 0.12), transparent 50%), var(--surface); }
 .founder img { width: 140px; height: auto; flex-shrink: 0; border-radius: 16px; border: 1px solid var(--line-strong); }
 .founder h3 { margin: 0.35rem 0 0.6rem; font-size: 1.6rem; }
-.founder p:not(.tile-num) { color: var(--text-2); max-width: 44rem; }
+.founder p:not(.tile-num) { color: var(--text-2); }
 .founder .text-link { margin-top: 0.9rem; }
 @media (max-width: 900px) { .reviews { grid-template-columns: minmax(0, 1fr); } }
 @media (max-width: 640px) { .founder { flex-direction: column; align-items: flex-start; } }
@@ -2243,3 +2243,34 @@ p {
 /* Services: old section links still land on the merged cards */
 .anchor { position: absolute; scroll-margin-top: 100px; }
 .principles-flush { margin-top: 0; }
+
+/* Consistent text: one line length for standalone paragraphs, one size inside cards */
+:root { --measure: 44rem; }
+.lead,
+.hero .lead,
+.section-lead,
+.tile-lg > p,
+.flow-card > p,
+.process-note,
+.founder p:not(.tile-num),
+.quick-win div p,
+.cta p,
+.faq details p { max-width: var(--measure); }
+.section-head { max-width: 52rem; }
+.tile p,
+.tile-lg > p,
+.flow-card p,
+.price-card p,
+.process p,
+.process .deliverable,
+.quick-win div p,
+.founder p:not(.tile-num) { font-size: 1rem; }
+h1, h2 { text-wrap: balance; }
+p, .principle span { text-wrap: pretty; }
+.keep { white-space: nowrap; }
+
+/* Line up the "You get" boxes across the three stages */
+@media (min-width: 901px) {
+  .process { row-gap: 0; }
+  .process > li { grid-row: span 4; grid-template-rows: subgrid; }
+}
