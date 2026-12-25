@@ -2193,12 +2193,22 @@ p {
 
 /* Home page: lead service tile with three stacked beside it */
 .bento-lead .tile-lg { grid-row: span 3; }
+.bento-lead .mock-row span { white-space: normal; }
+.bento-lead .mock-row .chip { white-space: nowrap; }
 .bento-lead .tile-lg .mock { margin-block: auto; }
 @media (min-width: 1025px) { .bento-lead .mock-row { padding: 1.25rem 1.2rem; } }
 @media (min-width: 641px) and (max-width: 1024px) {
   .bento-lead .tile-lg { grid-row: auto; }
   .bento-lead .tile:last-child { grid-column: span 2; }
 }
+
+.tile .tile-price { font-family: var(--mono); font-size: 0.85rem; color: var(--muted); }
+.tile .tile-pitch { color: var(--text); font-size: 1.2rem; font-weight: 600; letter-spacing: -0.02em; }
+.tile .tile-price strong { font-family: var(--sans); font-size: 1.5rem; font-weight: 800; letter-spacing: -0.03em; color: var(--lime); margin-left: 0.2rem; }
+
+/* Services: four prices */
+@media (min-width: 1101px) { .price-grid-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+@media (min-width: 641px) and (max-width: 1100px) { .price-grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 
 /* Home page: security line and Quick win under the three stages */
 .process-note { margin-top: clamp(2rem, 4vw, 3rem); color: var(--text-2); }
