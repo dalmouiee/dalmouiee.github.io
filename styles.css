@@ -2201,7 +2201,7 @@ p {
 }
 
 .tile .tile-price { font-family: var(--mono); font-size: 0.85rem; color: var(--muted); }
-.tile .tile-price strong { font-family: var(--sans); font-size: 1.5rem; font-weight: 800; letter-spacing: -0.03em; color: var(--lime); margin-right: 0.3rem; }
+.tile .tile-price strong { font-family: var(--sans); font-size: 1.5rem; font-weight: 800; letter-spacing: -0.03em; color: var(--lime); margin-left: 0.2rem; }
 
 /* Services: four prices */
 @media (min-width: 1101px) { .price-grid-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
