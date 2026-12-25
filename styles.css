@@ -2277,3 +2277,11 @@ p, .principle span { text-wrap: pretty; }
 
 /* Phones: size the hero grid to its original height, so the shorter hero keeps the same fade */
 @media (max-width: 900px) { .home .hero .bg-grid { bottom: auto; height: 1740px; } }
+
+/* Phones and tablets: teal left, dark middle, blue right, as on desktop. Sized to the
+   screen width so the two glows never overlap into one blue wash. */
+@media (max-width: 900px) {
+  .home .glow { filter: blur(15vw); }
+  .home .glow-a { width: 58vw; height: 420px; top: -150px; left: -24vw; opacity: 0.65; }
+  .home .glow-b { width: 60vw; height: 460px; top: -130px; right: -27vw; opacity: 0.55; }
+}
