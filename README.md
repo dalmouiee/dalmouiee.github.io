@@ -34,4 +34,5 @@ In `projects.html`, copy an existing card (see the `ADD A CASE STUDY HERE` comme
 - **Favicon / app icon:** `favicon.svg` (mark on a dark rounded tile) and `assets/apple-touch-icon.png` (180×180).
 - **Colours:** background `#07080c`, gradient royal blue `#2b59ff` → cyan `#22d3ee` → light green `#86efac` → green `#22c55e`, accent green `#4ade80`. The logo core is white.
 - **Type:** Geist (headings and body) and Geist Mono (labels). In the wordmark, "AI" is set in Geist Mono with the gradient so the capital I has bars and never reads as "AL".
+- **Voice:** the site speaks as AI Armour ("AI Armour", "we", "our"), never "I" or "my". Use Daniel's name only for the founder, his career history and in client quotes. Write for business owners: plain words, no technical acronyms.
 - Keep AI wording vendor-neutral: say "AI agents", or list ChatGPT, Claude and Gemini together.
