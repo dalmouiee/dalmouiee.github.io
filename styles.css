@@ -1061,12 +1061,87 @@ p {
 /* ---------- Testimonials ---------- */
 
 .reviews {
+  margin-top: 1rem;
+}
+
+/* Scrolls sideways on its own; site.js adds the cycling and the buttons */
+.reviews-track {
+  --per-view: 3;
+  --gap: 1rem;
+  position: relative;
   display: grid;
-  grid-template-columns: 1.3fr 1fr;
-  gap: 1rem;
+  grid-auto-flow: column;
+  grid-auto-columns: calc((100% - (var(--per-view) - 1) * var(--gap)) / var(--per-view));
+  gap: var(--gap);
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+}
+
+.reviews-track::-webkit-scrollbar {
+  display: none;
+}
+
+.reviews-track:focus-visible {
+  border-radius: var(--radius);
+}
+
+.reviews-controls {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+.reviews-controls[hidden] {
+  display: none;
+}
+
+.reviews-controls button {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 1px solid var(--line-strong);
+  border-radius: 50%;
+  background: var(--surface);
+  color: var(--text);
+  cursor: pointer;
+}
+
+.reviews-controls button:hover {
+  border-color: var(--cyan);
+}
+
+.reviews-controls svg {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.reviews-controls .icon-play,
+.reviews-controls .is-paused .icon-pause {
+  display: none;
+}
+
+.reviews-controls .is-paused .icon-play {
+  display: block;
+}
+
+@media (max-width: 900px) {
+  .reviews-track { --per-view: 2; }
+}
+
+@media (max-width: 640px) {
+  .reviews-track { --per-view: 1; }
 }
 
 .testimonial {
+  scroll-snap-align: start;
   margin: 0;
   display: flex;
   flex-direction: column;
@@ -1671,7 +1746,6 @@ p {
 
   .process,
   .grid-3,
-  .reviews,
   .split,
   .service-row {
     grid-template-columns: 1fr;
@@ -2222,13 +2296,11 @@ p {
 @media (max-width: 900px) { .quick-win { grid-template-columns: 1fr; justify-items: start; } }
 
 /* Home page: founder card above the reviews. The photo is 179px wide, so keep it small. */
-.reviews { grid-template-columns: repeat(3, minmax(0, 1fr)); margin-top: 1rem; }
 .founder { display: flex; align-items: center; gap: clamp(1.5rem, 3vw, 2.5rem); padding: clamp(1.5rem, 3vw, 2rem); border: 1px solid var(--line-strong); border-radius: var(--radius); background: radial-gradient(600px circle at 0% 0%, rgba(34, 211, 238, 0.12), transparent 50%), radial-gradient(500px circle at 100% 100%, rgba(43, 89, 255, 0.14), transparent 50%), var(--surface); }
 .founder img { width: 140px; height: auto; flex-shrink: 0; border-radius: 16px; border: 1px solid var(--line-strong); }
 .founder h3 { margin: 0.35rem 0 0.6rem; font-size: 1.6rem; }
 .founder p:not(.tile-num) { color: var(--text-2); }
 .founder .text-link { margin-top: 0.9rem; }
-@media (max-width: 900px) { .reviews { grid-template-columns: minmax(0, 1fr); } }
 @media (max-width: 640px) { .founder { flex-direction: column; align-items: flex-start; } }
 
 /* Home page: tighter spacing between sections */

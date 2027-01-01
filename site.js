@@ -64,6 +64,69 @@
     });
   }
 
+  // Client reviews: move along one card every few seconds, then start again from the first.
+  // Waits while the visitor is hovering, focused inside, scrolling by hand or looking elsewhere.
+  document.querySelectorAll("[data-reviews]").forEach(function (root) {
+    var track = root.querySelector(".reviews-track");
+    var pause = root.querySelector("[data-reviews-pause]");
+    var still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    var paused = still;
+    var hovered = false;
+    var inView = !("IntersectionObserver" in window);
+    var timer;
+
+    var go = function (direction) {
+      var step = track.children[1].offsetLeft - track.children[0].offsetLeft;
+      var last = Math.round((track.scrollWidth - track.clientWidth) / step);
+      var next = Math.round(track.scrollLeft / step) + direction;
+      if (next > last) next = 0;
+      if (next < 0) next = last;
+      track.scrollTo({ left: next * step, behavior: still ? "auto" : "smooth" });
+    };
+    var restart = function () {
+      clearInterval(timer);
+      timer = setInterval(function () {
+        var focused = root.querySelector(":focus-visible");
+        if (!paused && !hovered && !focused && inView && !document.hidden) go(1);
+      }, 6000);
+    };
+    var showPaused = function () {
+      pause.classList.toggle("is-paused", paused);
+      pause.setAttribute("aria-label", paused ? "Play reviews" : "Pause reviews");
+    };
+
+    root.querySelector("[data-reviews-prev]").addEventListener("click", function () {
+      go(-1);
+      restart();
+    });
+    root.querySelector("[data-reviews-next]").addEventListener("click", function () {
+      go(1);
+      restart();
+    });
+    pause.addEventListener("click", function () {
+      paused = !paused;
+      showPaused();
+      restart();
+    });
+    // Touch has no real hover, so only a mouse holds the cards still
+    track.addEventListener("pointerenter", function (event) {
+      hovered = event.pointerType === "mouse";
+    });
+    track.addEventListener("pointerleave", function () {
+      hovered = false;
+    });
+    track.addEventListener("scroll", restart, { passive: true });
+    if ("IntersectionObserver" in window) {
+      new IntersectionObserver(function (entries) {
+        inView = entries[entries.length - 1].isIntersecting;
+      }, { threshold: 0.4 }).observe(track);
+    }
+
+    root.querySelector(".reviews-controls").hidden = false;
+    showPaused();
+    restart();
+  });
+
   // Cursor glow on service tiles
   document.querySelectorAll(".tile").forEach(function (tile) {
     tile.addEventListener("pointermove", function (event) {
