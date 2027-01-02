@@ -24,7 +24,7 @@
       href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800&family=Geist+Mono:wght@400;500&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="./styles.css?v=18" />
+    <link rel="stylesheet" href="./styles.css?v=19" />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -221,35 +221,80 @@
               <a class="text-link" href="./about.html">More about AI Armour <span class="arrow" aria-hidden="true">&rarr;</span></a>
             </div>
           </aside>
-          <div class="reviews">
-            <figure class="testimonial reveal">
-              <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-              <blockquote>&ldquo;Daniel was excellent to work with and sorted out my fairly complex IT task quickly and competently.&rdquo;</blockquote>
-              <figcaption data-initials="NR"><div><strong>Natasha R.</strong><span>Zotero and Notion research workspace</span></div></figcaption>
-            </figure>
-            <figure class="testimonial reveal">
-              <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-              <blockquote>&ldquo;Brilliant job. Very efficient and knows his stuff. An expert in his field.&rdquo;</blockquote>
-              <figcaption data-initials="TU"><div><strong>Tommy U.</strong><span>OpenClaw AI agent set-up</span></div></figcaption>
-            </figure>
-            <figure class="testimonial reveal">
-              <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-              <blockquote>&ldquo;Daniel is a highly knowledgeable Azure and AWS instructor who truly cares about your learning.&rdquo;</blockquote>
-              <figcaption data-initials="AA"><div><strong>Anubhav A.</strong><span>AWS and Azure cloud training</span></div></figcaption>
-            </figure>
-
+          <div class="reviews reveal" data-reviews role="group" aria-roledescription="carousel" aria-label="Client reviews">
             <!--
-              ADD NEW CLIENT REVIEWS HERE.
-              Copy this block, remove the comment markers and fill in the details.
-              Only publish reviews you have the client's written permission to use.
-              Keep the home page to three: swap an older review out when adding one.
-
-            <figure class="testimonial reveal">
-              <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-              <blockquote>&ldquo;CLIENT QUOTE GOES HERE.&rdquo;</blockquote>
-              <figcaption data-initials="XX"><div><strong>CLIENT NAME</strong><span>ROLE, BUSINESS &middot; WHAT WAS DELIVERED</span></div></figcaption>
-            </figure>
+              Reviews cycle in this order: Bishal first, then closest match to our services. To add one, copy a <figure> block below.
+              Use the client's own words. Show only the name Airtasker shows (first name and
+              initial) unless the client has agreed to more. Bishal Shrestha agreed to his name and
+              business name being used here.
             -->
+            <div class="reviews-track" tabindex="0" role="group" aria-label="Reviews, scroll sideways for more">
+              <figure class="testimonial">
+                <div class="stars" role="img" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                <blockquote>&ldquo;Absolutely fantastic. I have found Daniel&rsquo;s service A class on IT and AI related matters for my business. I&rsquo;ll be using Daniel again and highly recommend his services again.&rdquo;</blockquote>
+                <figcaption data-initials="BS"><div><strong>Bishal Shrestha</strong><span>Financial Adviser, Advice Alley</span><span>IT, email and cyber security set-up</span></div></figcaption>
+              </figure>
+              <figure class="testimonial">
+                <div class="stars" role="img" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                <blockquote>&ldquo;Great communication in helping me with the workflow consultation. Thanks Daniel!&rdquo;</blockquote>
+                <figcaption data-initials="CF"><div><strong>Christine F.</strong><span>AI workflow consultation for two businesses</span></div></figcaption>
+              </figure>
+              <figure class="testimonial">
+                <div class="stars" role="img" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                <blockquote>&ldquo;Daniel was super responsive, really knowledgeable and patient helping me with quite an open-ended task. Really knows his stuff, will use again. Thanks Daniel!&rdquo;</blockquote>
+                <figcaption data-initials="KJ"><div><strong>Kiara J.</strong><span>AI workspace set-up and guidance</span></div></figcaption>
+              </figure>
+              <figure class="testimonial">
+                <div class="stars" role="img" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                <blockquote>&ldquo;Brilliant job. Very efficient and knows his stuff. An expert in his field. Highly recommend.&rdquo;</blockquote>
+                <figcaption data-initials="TU"><div><strong>Tommy U.</strong><span>OpenClaw AI agent set-up</span></div></figcaption>
+              </figure>
+              <figure class="testimonial">
+                <div class="stars" role="img" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                <blockquote>&ldquo;Daniel was excellent to work with and sorted out my fairly complex IT task quickly and competently.&rdquo;</blockquote>
+                <figcaption data-initials="NR"><div><strong>Natasha R.</strong><span>Zotero and Notion research workspace</span></div></figcaption>
+              </figure>
+              <figure class="testimonial">
+                <div class="stars" role="img" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                <blockquote>&ldquo;Thanks for your help Daniel! It was a pleasure working with you.&rdquo;</blockquote>
+                <figcaption data-initials="JL"><div><strong>Josh L.</strong><span>AI tools training</span></div></figcaption>
+              </figure>
+              <figure class="testimonial">
+                <div class="stars" role="img" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                <blockquote>&ldquo;Daniel is fantastic to work with. Thank you mate.&rdquo;</blockquote>
+                <figcaption data-initials="JC"><div><strong>Jesse C.</strong><span>Google Cloud code review</span></div></figcaption>
+              </figure>
+              <figure class="testimonial">
+                <div class="stars" role="img" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                <blockquote>&ldquo;Great working with Daniel so far. Highly recommended.&rdquo;</blockquote>
+                <figcaption data-initials="AF"><div><strong>Adam F.</strong><span>AI software engineering</span></div></figcaption>
+              </figure>
+              <figure class="testimonial">
+                <div class="stars" role="img" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                <blockquote>&ldquo;Daniel is a highly knowledgeable Azure and AWS instructor who truly cares about your learning.&rdquo;</blockquote>
+                <figcaption data-initials="AA"><div><strong>Anubhav A.</strong><span>AWS and Azure cloud training</span></div></figcaption>
+              </figure>
+              <figure class="testimonial">
+                <div class="stars" role="img" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                <blockquote>&ldquo;Daniel was great. Excellent communication and detail with our discussions.&rdquo;</blockquote>
+                <figcaption data-initials="NW"><div><strong>Nathan W.</strong><span>AI engineering advice for a start-up</span></div></figcaption>
+              </figure>
+              <figure class="testimonial">
+                <div class="stars" role="img" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                <blockquote>&ldquo;Daniel was fantastic to work with! Very helpful, professional, and efficient. Great communication and completed everything ahead of the deadline. Highly recommended!&rdquo;</blockquote>
+                <figcaption data-initials="AY"><div><strong>Ahmet Y.</strong><span>Software project</span></div></figcaption>
+              </figure>
+              <figure class="testimonial">
+                <div class="stars" role="img" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                <blockquote>&ldquo;Knew his subject, asked about details I had to explain. Efficient, friendly but totally professional. Thanks Daniel.&rdquo;</blockquote>
+                <figcaption data-initials="PT"><div><strong>Paul T.</strong><span>Home lab hardware set-up</span></div></figcaption>
+              </figure>
+            </div>
+            <div class="reviews-controls" hidden>
+              <button type="button" data-reviews-prev aria-label="Previous review"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M10 3 5 8l5 5"/></svg></button>
+              <button type="button" data-reviews-pause aria-label="Pause reviews"><svg class="icon-pause" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M5.5 3.5v9M10.5 3.5v9"/></svg><svg class="icon-play" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M5 3.2v9.6L12.5 8z"/></svg></button>
+              <button type="button" data-reviews-next aria-label="Next review"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="m6 3 5 5-5 5"/></svg></button>
+            </div>
           </div>
 
           <p class="source-note">
@@ -317,6 +362,6 @@
       </div>
     </footer>
 
-    <script src="./site.js?v=13" defer></script>
+    <script src="./site.js?v=14" defer></script>
   </body>
 </html>
